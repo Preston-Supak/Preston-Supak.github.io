@@ -1,0 +1,16 @@
+# Preston Supak, REALTOR®
+
+> Preston Supak is a REALTOR® (Texas real estate sales agent, TREC license no. 852232) with Aggieland Properties in College Station, Texas. He helps people buy, sell and lease homes in Bryan and College Station, and handles property management for owners.
+
+- Brokerage: Aggieland Properties, 750 William D. Fitch Pkwy, Suite 130, College Station, TX 77845
+- Area: Bryan / College Station, Texas
+- Leasing near Texas A&M University and Blinn College, including Pershing Pointe and The Revelry
+- Model home: 2847 Papa Bear Dr, College Station (text first so he's there)
+- Phone / text: (979) 406-2423
+- Email: preston@aggieland-properties.com
+
+## Pages
+
+- [Contact card](https://preston-supak.github.io/realtor/): buying, selling, leasing and property management; text, call, email or save his contact
+- [Pershing Pointe card](https://preston-supak.github.io/): tour the model at 2847 Papa Bear Dr
+- [Information About Brokerage Services](https://preston-supak.github.io/iabs.pdf)
